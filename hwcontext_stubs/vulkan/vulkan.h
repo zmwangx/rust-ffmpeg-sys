@@ -61,7 +61,7 @@ typedef struct VkPhysicalDeviceFeatures2 {
     void           *pNext;
     VkBool32        features[55];
 } VkPhysicalDeviceFeatures2;
-_Static_assert(sizeof(VkPhysicalDeviceFeatures2) == 240,
-               "VkPhysicalDeviceFeatures2 must be 240 bytes (Vulkan 1.1 frozen ABI)");
+_Static_assert(sizeof(VkPhysicalDeviceFeatures2) == (sizeof(void *) == 8 ? 240 : 228),
+               "VkPhysicalDeviceFeatures2 must be 240 bytes on 64-bit or 228 bytes on 32-bit (Vulkan 1.1 frozen ABI)");
 
 #endif
