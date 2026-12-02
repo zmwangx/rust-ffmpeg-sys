@@ -54,8 +54,9 @@ typedef void (*PFN_vkVoidFunction)(void);
 typedef PFN_vkVoidFunction (*PFN_vkGetInstanceProcAddr)(VkInstance, const char *);
 
 // Embedded BY VALUE, so its size must be exact. Defined structurally (the frozen
-// Vulkan 1.1 layout) so clang derives size = 240; _Static_assert pins it. The
-// "55" is VkPhysicalDeviceFeatures's member count (frozen; grows via pNext).
+// Vulkan 1.1 layout) so clang derives size = 240 (64-bit) / 228 (32-bit);
+// _Static_assert pins it. The "55" is VkPhysicalDeviceFeatures's member count
+// (frozen; grows via pNext).
 typedef struct VkPhysicalDeviceFeatures2 {
     VkStructureType sType;
     void           *pNext;
