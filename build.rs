@@ -744,7 +744,7 @@ fn build(sysroot: Option<&str>) -> io::Result<()> {
     enable!(configure, "BUILD_VULKAN", "vulkan");
 
     // other external libraries
-    enable!(configure, "BUILD_LIB_DRM", "libdrm");
+    enable!(configure, "BUILD_DRM", "libdrm");
     enable!(configure, "BUILD_NVENC", "nvenc");
     // nvenc needs the nv-codec-headers, which --disable-autodetect leaves off
     enable!(configure, "BUILD_NVENC", "ffnvcodec");
