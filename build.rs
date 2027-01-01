@@ -1733,8 +1733,16 @@ fn main() {
         .blocklist_function("ynl")
         .opaque_type("__mingw_ldbl_type_t")
         .default_enum_style(bindgen::EnumVariation::Rust {
-            non_exhaustive: env::var("CARGO_FEATURE_NON_EXHAUSTIVE_ENUMS").is_ok(),
+            non_exhaustive: false,
         })
+        // FFmpeg's own are numbers with names. In C such a field holds any number, and FFmpeg hands out ones without a
+        // name: a library that is newer than these headers has more of them, a file says what it likes, an option takes
+        // any number, and some functions answer with an error. A value that a Rust enum doesn't have is undefined
+        // behaviour. The small letter in the pattern leaves out enums without a name, which bindgen matches by their
+        // constants.
+        .newtype_enum(r"(AV|Sw)\w*[a-z]\w*")
+        // Those that are flags can be put together with `|`. bindgen asks this pattern first.
+        .bitfield_enum(r"(AV|Sw)\w*(Flags?|Props)|SwsBackend|AVRounding")
         .prepend_enum_name(false)
         .wrap_unsafe_ops(true)
         .derive_eq(true)

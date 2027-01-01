@@ -1,291 +1,290 @@
 use crate::AVPixelFormat;
-use crate::AVPixelFormat::*;
 
 #[cfg(target_endian = "little")]
-pub const AV_PIX_FMT_RGB32: AVPixelFormat = AV_PIX_FMT_BGRA;
+pub const AV_PIX_FMT_RGB32: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_BGRA;
 #[cfg(target_endian = "little")]
-pub const AV_PIX_FMT_RGB32_1: AVPixelFormat = AV_PIX_FMT_ABGR;
+pub const AV_PIX_FMT_RGB32_1: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_ABGR;
 #[cfg(target_endian = "little")]
-pub const AV_PIX_FMT_BGR32: AVPixelFormat = AV_PIX_FMT_RGBA;
+pub const AV_PIX_FMT_BGR32: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_RGBA;
 #[cfg(target_endian = "little")]
-pub const AV_PIX_FMT_BGR32_1: AVPixelFormat = AV_PIX_FMT_ARGB;
+pub const AV_PIX_FMT_BGR32_1: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_ARGB;
 #[cfg(target_endian = "little")]
-pub const AV_PIX_FMT_0RGB32: AVPixelFormat = AV_PIX_FMT_BGR0;
+pub const AV_PIX_FMT_0RGB32: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_BGR0;
 #[cfg(target_endian = "little")]
-pub const AV_PIX_FMT_0BGR32: AVPixelFormat = AV_PIX_FMT_RGB0;
+pub const AV_PIX_FMT_0BGR32: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_RGB0;
 
 #[cfg(target_endian = "little")]
-pub const AV_PIX_FMT_GRAY16: AVPixelFormat = AV_PIX_FMT_GRAY16LE;
+pub const AV_PIX_FMT_GRAY16: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_GRAY16LE;
 #[cfg(target_endian = "little")]
-pub const AV_PIX_FMT_YA16: AVPixelFormat = AV_PIX_FMT_YA16LE;
+pub const AV_PIX_FMT_YA16: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_YA16LE;
 #[cfg(target_endian = "little")]
-pub const AV_PIX_FMT_RGB48: AVPixelFormat = AV_PIX_FMT_RGB48LE;
+pub const AV_PIX_FMT_RGB48: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_RGB48LE;
 #[cfg(target_endian = "little")]
-pub const AV_PIX_FMT_RGB565: AVPixelFormat = AV_PIX_FMT_RGB565LE;
+pub const AV_PIX_FMT_RGB565: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_RGB565LE;
 #[cfg(target_endian = "little")]
-pub const AV_PIX_FMT_RGB555: AVPixelFormat = AV_PIX_FMT_RGB555LE;
+pub const AV_PIX_FMT_RGB555: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_RGB555LE;
 #[cfg(target_endian = "little")]
-pub const AV_PIX_FMT_RGB444: AVPixelFormat = AV_PIX_FMT_RGB444LE;
+pub const AV_PIX_FMT_RGB444: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_RGB444LE;
 #[cfg(target_endian = "little")]
-pub const AV_PIX_FMT_BGR48: AVPixelFormat = AV_PIX_FMT_BGR48LE;
+pub const AV_PIX_FMT_BGR48: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_BGR48LE;
 #[cfg(target_endian = "little")]
-pub const AV_PIX_FMT_BGR565: AVPixelFormat = AV_PIX_FMT_BGR565LE;
+pub const AV_PIX_FMT_BGR565: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_BGR565LE;
 #[cfg(target_endian = "little")]
-pub const AV_PIX_FMT_BGR555: AVPixelFormat = AV_PIX_FMT_BGR555LE;
+pub const AV_PIX_FMT_BGR555: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_BGR555LE;
 #[cfg(target_endian = "little")]
-pub const AV_PIX_FMT_BGR444: AVPixelFormat = AV_PIX_FMT_BGR444LE;
+pub const AV_PIX_FMT_BGR444: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_BGR444LE;
 
 #[cfg(target_endian = "little")]
-pub const AV_PIX_FMT_YUV420P9: AVPixelFormat = AV_PIX_FMT_YUV420P9LE;
+pub const AV_PIX_FMT_YUV420P9: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_YUV420P9LE;
 #[cfg(target_endian = "little")]
-pub const AV_PIX_FMT_YUV422P9: AVPixelFormat = AV_PIX_FMT_YUV422P9LE;
+pub const AV_PIX_FMT_YUV422P9: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_YUV422P9LE;
 #[cfg(target_endian = "little")]
-pub const AV_PIX_FMT_YUV444P9: AVPixelFormat = AV_PIX_FMT_YUV444P9LE;
+pub const AV_PIX_FMT_YUV444P9: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_YUV444P9LE;
 #[cfg(target_endian = "little")]
-pub const AV_PIX_FMT_YUV420P10: AVPixelFormat = AV_PIX_FMT_YUV420P10LE;
+pub const AV_PIX_FMT_YUV420P10: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_YUV420P10LE;
 #[cfg(target_endian = "little")]
-pub const AV_PIX_FMT_YUV422P10: AVPixelFormat = AV_PIX_FMT_YUV422P10LE;
+pub const AV_PIX_FMT_YUV422P10: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_YUV422P10LE;
 #[cfg(target_endian = "little")]
-pub const AV_PIX_FMT_YUV440P10: AVPixelFormat = AV_PIX_FMT_YUV440P10LE;
+pub const AV_PIX_FMT_YUV440P10: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_YUV440P10LE;
 #[cfg(target_endian = "little")]
-pub const AV_PIX_FMT_YUV444P10: AVPixelFormat = AV_PIX_FMT_YUV444P10LE;
+pub const AV_PIX_FMT_YUV444P10: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_YUV444P10LE;
 #[cfg(target_endian = "little")]
-pub const AV_PIX_FMT_YUV420P12: AVPixelFormat = AV_PIX_FMT_YUV420P12LE;
+pub const AV_PIX_FMT_YUV420P12: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_YUV420P12LE;
 #[cfg(target_endian = "little")]
-pub const AV_PIX_FMT_YUV422P12: AVPixelFormat = AV_PIX_FMT_YUV422P12LE;
+pub const AV_PIX_FMT_YUV422P12: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_YUV422P12LE;
 #[cfg(target_endian = "little")]
-pub const AV_PIX_FMT_YUV440P12: AVPixelFormat = AV_PIX_FMT_YUV440P12LE;
+pub const AV_PIX_FMT_YUV440P12: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_YUV440P12LE;
 #[cfg(target_endian = "little")]
-pub const AV_PIX_FMT_YUV444P12: AVPixelFormat = AV_PIX_FMT_YUV444P12LE;
+pub const AV_PIX_FMT_YUV444P12: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_YUV444P12LE;
 #[cfg(target_endian = "little")]
-pub const AV_PIX_FMT_YUV420P14: AVPixelFormat = AV_PIX_FMT_YUV420P14LE;
+pub const AV_PIX_FMT_YUV420P14: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_YUV420P14LE;
 #[cfg(target_endian = "little")]
-pub const AV_PIX_FMT_YUV422P14: AVPixelFormat = AV_PIX_FMT_YUV422P14LE;
+pub const AV_PIX_FMT_YUV422P14: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_YUV422P14LE;
 #[cfg(target_endian = "little")]
-pub const AV_PIX_FMT_YUV444P14: AVPixelFormat = AV_PIX_FMT_YUV444P14LE;
+pub const AV_PIX_FMT_YUV444P14: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_YUV444P14LE;
 #[cfg(target_endian = "little")]
-pub const AV_PIX_FMT_YUV420P16: AVPixelFormat = AV_PIX_FMT_YUV420P16LE;
+pub const AV_PIX_FMT_YUV420P16: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_YUV420P16LE;
 #[cfg(target_endian = "little")]
-pub const AV_PIX_FMT_YUV422P16: AVPixelFormat = AV_PIX_FMT_YUV422P16LE;
+pub const AV_PIX_FMT_YUV422P16: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_YUV422P16LE;
 #[cfg(target_endian = "little")]
-pub const AV_PIX_FMT_YUV444P16: AVPixelFormat = AV_PIX_FMT_YUV444P16LE;
+pub const AV_PIX_FMT_YUV444P16: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_YUV444P16LE;
 
 #[cfg(target_endian = "little")]
-pub const AV_PIX_FMT_GBRP9: AVPixelFormat = AV_PIX_FMT_GBRP9LE;
+pub const AV_PIX_FMT_GBRP9: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_GBRP9LE;
 #[cfg(target_endian = "little")]
-pub const AV_PIX_FMT_GBRP10: AVPixelFormat = AV_PIX_FMT_GBRP10LE;
+pub const AV_PIX_FMT_GBRP10: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_GBRP10LE;
 #[cfg(target_endian = "little")]
-pub const AV_PIX_FMT_GBRP12: AVPixelFormat = AV_PIX_FMT_GBRP12LE;
+pub const AV_PIX_FMT_GBRP12: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_GBRP12LE;
 #[cfg(target_endian = "little")]
-pub const AV_PIX_FMT_GBRP14: AVPixelFormat = AV_PIX_FMT_GBRP14LE;
+pub const AV_PIX_FMT_GBRP14: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_GBRP14LE;
 #[cfg(target_endian = "little")]
-pub const AV_PIX_FMT_GBRP16: AVPixelFormat = AV_PIX_FMT_GBRP16LE;
+pub const AV_PIX_FMT_GBRP16: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_GBRP16LE;
 #[cfg(target_endian = "little")]
-pub const AV_PIX_FMT_GBRAP16: AVPixelFormat = AV_PIX_FMT_GBRAP16LE;
+pub const AV_PIX_FMT_GBRAP16: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_GBRAP16LE;
 
 #[cfg(target_endian = "little")]
-pub const AV_PIX_FMT_BAYER_BGGR16: AVPixelFormat = AV_PIX_FMT_BAYER_BGGR16LE;
+pub const AV_PIX_FMT_BAYER_BGGR16: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_BAYER_BGGR16LE;
 #[cfg(target_endian = "little")]
-pub const AV_PIX_FMT_BAYER_RGGB16: AVPixelFormat = AV_PIX_FMT_BAYER_RGGB16LE;
+pub const AV_PIX_FMT_BAYER_RGGB16: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_BAYER_RGGB16LE;
 #[cfg(target_endian = "little")]
-pub const AV_PIX_FMT_BAYER_GBRG16: AVPixelFormat = AV_PIX_FMT_BAYER_GBRG16LE;
+pub const AV_PIX_FMT_BAYER_GBRG16: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_BAYER_GBRG16LE;
 #[cfg(target_endian = "little")]
-pub const AV_PIX_FMT_BAYER_GRBG16: AVPixelFormat = AV_PIX_FMT_BAYER_GRBG16LE;
+pub const AV_PIX_FMT_BAYER_GRBG16: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_BAYER_GRBG16LE;
 
 #[cfg(target_endian = "little")]
-pub const AV_PIX_FMT_YUVA420P9: AVPixelFormat = AV_PIX_FMT_YUVA420P9LE;
+pub const AV_PIX_FMT_YUVA420P9: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_YUVA420P9LE;
 #[cfg(target_endian = "little")]
-pub const AV_PIX_FMT_YUVA422P9: AVPixelFormat = AV_PIX_FMT_YUVA422P9LE;
+pub const AV_PIX_FMT_YUVA422P9: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_YUVA422P9LE;
 #[cfg(target_endian = "little")]
-pub const AV_PIX_FMT_YUVA444P9: AVPixelFormat = AV_PIX_FMT_YUVA444P9LE;
+pub const AV_PIX_FMT_YUVA444P9: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_YUVA444P9LE;
 #[cfg(target_endian = "little")]
-pub const AV_PIX_FMT_YUVA420P10: AVPixelFormat = AV_PIX_FMT_YUVA420P10LE;
+pub const AV_PIX_FMT_YUVA420P10: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_YUVA420P10LE;
 #[cfg(target_endian = "little")]
-pub const AV_PIX_FMT_YUVA422P10: AVPixelFormat = AV_PIX_FMT_YUVA422P10LE;
+pub const AV_PIX_FMT_YUVA422P10: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_YUVA422P10LE;
 #[cfg(target_endian = "little")]
-pub const AV_PIX_FMT_YUVA444P10: AVPixelFormat = AV_PIX_FMT_YUVA444P10LE;
+pub const AV_PIX_FMT_YUVA444P10: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_YUVA444P10LE;
 #[cfg(target_endian = "little")]
-pub const AV_PIX_FMT_YUVA420P16: AVPixelFormat = AV_PIX_FMT_YUVA420P16LE;
+pub const AV_PIX_FMT_YUVA420P16: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_YUVA420P16LE;
 #[cfg(target_endian = "little")]
-pub const AV_PIX_FMT_YUVA422P16: AVPixelFormat = AV_PIX_FMT_YUVA422P16LE;
+pub const AV_PIX_FMT_YUVA422P16: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_YUVA422P16LE;
 #[cfg(target_endian = "little")]
-pub const AV_PIX_FMT_YUVA444P16: AVPixelFormat = AV_PIX_FMT_YUVA444P16LE;
+pub const AV_PIX_FMT_YUVA444P16: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_YUVA444P16LE;
 
 #[cfg(target_endian = "little")]
-pub const AV_PIX_FMT_XYZ12: AVPixelFormat = AV_PIX_FMT_XYZ12LE;
+pub const AV_PIX_FMT_XYZ12: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_XYZ12LE;
 #[cfg(target_endian = "little")]
-pub const AV_PIX_FMT_NV20: AVPixelFormat = AV_PIX_FMT_NV20LE;
+pub const AV_PIX_FMT_NV20: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_NV20LE;
 #[cfg(target_endian = "little")]
-pub const AV_PIX_FMT_AYUV64: AVPixelFormat = AV_PIX_FMT_AYUV64LE;
+pub const AV_PIX_FMT_AYUV64: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_AYUV64LE;
 
 #[cfg(target_endian = "big")]
-pub const AV_PIX_FMT_RGB32: AVPixelFormat = AV_PIX_FMT_ARGB;
+pub const AV_PIX_FMT_RGB32: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_ARGB;
 #[cfg(target_endian = "big")]
-pub const AV_PIX_FMT_RGB32_1: AVPixelFormat = AV_PIX_FMT_RGBA;
+pub const AV_PIX_FMT_RGB32_1: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_RGBA;
 #[cfg(target_endian = "big")]
-pub const AV_PIX_FMT_BGR32: AVPixelFormat = AV_PIX_FMT_ABGR;
+pub const AV_PIX_FMT_BGR32: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_ABGR;
 #[cfg(target_endian = "big")]
-pub const AV_PIX_FMT_BGR32_1: AVPixelFormat = AV_PIX_FMT_BGRA;
+pub const AV_PIX_FMT_BGR32_1: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_BGRA;
 #[cfg(target_endian = "big")]
-pub const AV_PIX_FMT_0RGB32: AVPixelFormat = AV_PIX_FMT_0RGB;
+pub const AV_PIX_FMT_0RGB32: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_0RGB;
 #[cfg(target_endian = "big")]
-pub const AV_PIX_FMT_0BGR32: AVPixelFormat = AV_PIX_FMT_0BGR;
+pub const AV_PIX_FMT_0BGR32: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_0BGR;
 
 #[cfg(target_endian = "big")]
-pub const AV_PIX_FMT_GRAY16: AVPixelFormat = AV_PIX_FMT_GRAY16BE;
+pub const AV_PIX_FMT_GRAY16: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_GRAY16BE;
 #[cfg(target_endian = "big")]
-pub const AV_PIX_FMT_YA16: AVPixelFormat = AV_PIX_FMT_YA16BE;
+pub const AV_PIX_FMT_YA16: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_YA16BE;
 #[cfg(target_endian = "big")]
-pub const AV_PIX_FMT_RGB48: AVPixelFormat = AV_PIX_FMT_RGB48BE;
+pub const AV_PIX_FMT_RGB48: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_RGB48BE;
 #[cfg(target_endian = "big")]
-pub const AV_PIX_FMT_RGB565: AVPixelFormat = AV_PIX_FMT_RGB565BE;
+pub const AV_PIX_FMT_RGB565: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_RGB565BE;
 #[cfg(target_endian = "big")]
-pub const AV_PIX_FMT_RGB555: AVPixelFormat = AV_PIX_FMT_RGB555BE;
+pub const AV_PIX_FMT_RGB555: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_RGB555BE;
 #[cfg(target_endian = "big")]
-pub const AV_PIX_FMT_RGB444: AVPixelFormat = AV_PIX_FMT_RGB444BE;
+pub const AV_PIX_FMT_RGB444: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_RGB444BE;
 #[cfg(target_endian = "big")]
-pub const AV_PIX_FMT_BGR48: AVPixelFormat = AV_PIX_FMT_BGR48BE;
+pub const AV_PIX_FMT_BGR48: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_BGR48BE;
 #[cfg(target_endian = "big")]
-pub const AV_PIX_FMT_BGR565: AVPixelFormat = AV_PIX_FMT_BGR565BE;
+pub const AV_PIX_FMT_BGR565: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_BGR565BE;
 #[cfg(target_endian = "big")]
-pub const AV_PIX_FMT_BGR555: AVPixelFormat = AV_PIX_FMT_BGR555BE;
+pub const AV_PIX_FMT_BGR555: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_BGR555BE;
 #[cfg(target_endian = "big")]
-pub const AV_PIX_FMT_BGR444: AVPixelFormat = AV_PIX_FMT_BGR444BE;
+pub const AV_PIX_FMT_BGR444: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_BGR444BE;
 
 #[cfg(target_endian = "big")]
-pub const AV_PIX_FMT_YUV420P9: AVPixelFormat = AV_PIX_FMT_YUV420P9BE;
+pub const AV_PIX_FMT_YUV420P9: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_YUV420P9BE;
 #[cfg(target_endian = "big")]
-pub const AV_PIX_FMT_YUV422P9: AVPixelFormat = AV_PIX_FMT_YUV422P9BE;
+pub const AV_PIX_FMT_YUV422P9: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_YUV422P9BE;
 #[cfg(target_endian = "big")]
-pub const AV_PIX_FMT_YUV444P9: AVPixelFormat = AV_PIX_FMT_YUV444P9BE;
+pub const AV_PIX_FMT_YUV444P9: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_YUV444P9BE;
 #[cfg(target_endian = "big")]
-pub const AV_PIX_FMT_YUV420P10: AVPixelFormat = AV_PIX_FMT_YUV420P10BE;
+pub const AV_PIX_FMT_YUV420P10: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_YUV420P10BE;
 #[cfg(target_endian = "big")]
-pub const AV_PIX_FMT_YUV422P10: AVPixelFormat = AV_PIX_FMT_YUV422P10BE;
+pub const AV_PIX_FMT_YUV422P10: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_YUV422P10BE;
 #[cfg(target_endian = "big")]
-pub const AV_PIX_FMT_YUV440P10: AVPixelFormat = AV_PIX_FMT_YUV440P10BE;
+pub const AV_PIX_FMT_YUV440P10: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_YUV440P10BE;
 #[cfg(target_endian = "big")]
-pub const AV_PIX_FMT_YUV444P10: AVPixelFormat = AV_PIX_FMT_YUV444P10BE;
+pub const AV_PIX_FMT_YUV444P10: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_YUV444P10BE;
 #[cfg(target_endian = "big")]
-pub const AV_PIX_FMT_YUV420P12: AVPixelFormat = AV_PIX_FMT_YUV420P12BE;
+pub const AV_PIX_FMT_YUV420P12: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_YUV420P12BE;
 #[cfg(target_endian = "big")]
-pub const AV_PIX_FMT_YUV422P12: AVPixelFormat = AV_PIX_FMT_YUV422P12BE;
+pub const AV_PIX_FMT_YUV422P12: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_YUV422P12BE;
 #[cfg(target_endian = "big")]
-pub const AV_PIX_FMT_YUV440P12: AVPixelFormat = AV_PIX_FMT_YUV440P12BE;
+pub const AV_PIX_FMT_YUV440P12: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_YUV440P12BE;
 #[cfg(target_endian = "big")]
-pub const AV_PIX_FMT_YUV444P12: AVPixelFormat = AV_PIX_FMT_YUV444P12BE;
+pub const AV_PIX_FMT_YUV444P12: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_YUV444P12BE;
 #[cfg(target_endian = "big")]
-pub const AV_PIX_FMT_YUV420P14: AVPixelFormat = AV_PIX_FMT_YUV420P14BE;
+pub const AV_PIX_FMT_YUV420P14: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_YUV420P14BE;
 #[cfg(target_endian = "big")]
-pub const AV_PIX_FMT_YUV422P14: AVPixelFormat = AV_PIX_FMT_YUV422P14BE;
+pub const AV_PIX_FMT_YUV422P14: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_YUV422P14BE;
 #[cfg(target_endian = "big")]
-pub const AV_PIX_FMT_YUV444P14: AVPixelFormat = AV_PIX_FMT_YUV444P14BE;
+pub const AV_PIX_FMT_YUV444P14: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_YUV444P14BE;
 #[cfg(target_endian = "big")]
-pub const AV_PIX_FMT_YUV420P16: AVPixelFormat = AV_PIX_FMT_YUV420P16BE;
+pub const AV_PIX_FMT_YUV420P16: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_YUV420P16BE;
 #[cfg(target_endian = "big")]
-pub const AV_PIX_FMT_YUV422P16: AVPixelFormat = AV_PIX_FMT_YUV422P16BE;
+pub const AV_PIX_FMT_YUV422P16: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_YUV422P16BE;
 #[cfg(target_endian = "big")]
-pub const AV_PIX_FMT_YUV444P16: AVPixelFormat = AV_PIX_FMT_YUV444P16BE;
+pub const AV_PIX_FMT_YUV444P16: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_YUV444P16BE;
 
 #[cfg(target_endian = "big")]
-pub const AV_PIX_FMT_GBRP9: AVPixelFormat = AV_PIX_FMT_GBRP9BE;
+pub const AV_PIX_FMT_GBRP9: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_GBRP9BE;
 #[cfg(target_endian = "big")]
-pub const AV_PIX_FMT_GBRP10: AVPixelFormat = AV_PIX_FMT_GBRP10BE;
+pub const AV_PIX_FMT_GBRP10: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_GBRP10BE;
 #[cfg(target_endian = "big")]
-pub const AV_PIX_FMT_GBRP12: AVPixelFormat = AV_PIX_FMT_GBRP12BE;
+pub const AV_PIX_FMT_GBRP12: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_GBRP12BE;
 #[cfg(target_endian = "big")]
-pub const AV_PIX_FMT_GBRP14: AVPixelFormat = AV_PIX_FMT_GBRP14BE;
+pub const AV_PIX_FMT_GBRP14: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_GBRP14BE;
 #[cfg(target_endian = "big")]
-pub const AV_PIX_FMT_GBRP16: AVPixelFormat = AV_PIX_FMT_GBRP16BE;
+pub const AV_PIX_FMT_GBRP16: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_GBRP16BE;
 #[cfg(target_endian = "big")]
-pub const AV_PIX_FMT_GBRAP16: AVPixelFormat = AV_PIX_FMT_GBRAP16BE;
+pub const AV_PIX_FMT_GBRAP16: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_GBRAP16BE;
 
 #[cfg(target_endian = "big")]
-pub const AV_PIX_FMT_BAYER_BGGR16: AVPixelFormat = AV_PIX_FMT_BAYER_BGGR16BE;
+pub const AV_PIX_FMT_BAYER_BGGR16: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_BAYER_BGGR16BE;
 #[cfg(target_endian = "big")]
-pub const AV_PIX_FMT_BAYER_RGGB16: AVPixelFormat = AV_PIX_FMT_BAYER_RGGB16BE;
+pub const AV_PIX_FMT_BAYER_RGGB16: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_BAYER_RGGB16BE;
 #[cfg(target_endian = "big")]
-pub const AV_PIX_FMT_BAYER_GBRG16: AVPixelFormat = AV_PIX_FMT_BAYER_GBRG16BE;
+pub const AV_PIX_FMT_BAYER_GBRG16: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_BAYER_GBRG16BE;
 #[cfg(target_endian = "big")]
-pub const AV_PIX_FMT_BAYER_GRBG16: AVPixelFormat = AV_PIX_FMT_BAYER_GRBG16BE;
+pub const AV_PIX_FMT_BAYER_GRBG16: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_BAYER_GRBG16BE;
 
 #[cfg(target_endian = "big")]
-pub const AV_PIX_FMT_YUVA420P9: AVPixelFormat = AV_PIX_FMT_YUVA420P9BE;
+pub const AV_PIX_FMT_YUVA420P9: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_YUVA420P9BE;
 #[cfg(target_endian = "big")]
-pub const AV_PIX_FMT_YUVA422P9: AVPixelFormat = AV_PIX_FMT_YUVA422P9BE;
+pub const AV_PIX_FMT_YUVA422P9: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_YUVA422P9BE;
 #[cfg(target_endian = "big")]
-pub const AV_PIX_FMT_YUVA444P9: AVPixelFormat = AV_PIX_FMT_YUVA444P9BE;
+pub const AV_PIX_FMT_YUVA444P9: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_YUVA444P9BE;
 #[cfg(target_endian = "big")]
-pub const AV_PIX_FMT_YUVA420P10: AVPixelFormat = AV_PIX_FMT_YUVA420P10BE;
+pub const AV_PIX_FMT_YUVA420P10: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_YUVA420P10BE;
 #[cfg(target_endian = "big")]
-pub const AV_PIX_FMT_YUVA422P10: AVPixelFormat = AV_PIX_FMT_YUVA422P10BE;
+pub const AV_PIX_FMT_YUVA422P10: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_YUVA422P10BE;
 #[cfg(target_endian = "big")]
-pub const AV_PIX_FMT_YUVA444P10: AVPixelFormat = AV_PIX_FMT_YUVA444P10BE;
+pub const AV_PIX_FMT_YUVA444P10: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_YUVA444P10BE;
 #[cfg(target_endian = "big")]
-pub const AV_PIX_FMT_YUVA420P16: AVPixelFormat = AV_PIX_FMT_YUVA420P16BE;
+pub const AV_PIX_FMT_YUVA420P16: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_YUVA420P16BE;
 #[cfg(target_endian = "big")]
-pub const AV_PIX_FMT_YUVA422P16: AVPixelFormat = AV_PIX_FMT_YUVA422P16BE;
+pub const AV_PIX_FMT_YUVA422P16: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_YUVA422P16BE;
 #[cfg(target_endian = "big")]
-pub const AV_PIX_FMT_YUVA444P16: AVPixelFormat = AV_PIX_FMT_YUVA444P16BE;
+pub const AV_PIX_FMT_YUVA444P16: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_YUVA444P16BE;
 
 #[cfg(target_endian = "big")]
-pub const AV_PIX_FMT_XYZ12: AVPixelFormat = AV_PIX_FMT_XYZ12BE;
+pub const AV_PIX_FMT_XYZ12: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_XYZ12BE;
 #[cfg(target_endian = "big")]
-pub const AV_PIX_FMT_NV20: AVPixelFormat = AV_PIX_FMT_NV20BE;
+pub const AV_PIX_FMT_NV20: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_NV20BE;
 #[cfg(target_endian = "big")]
-pub const AV_PIX_FMT_AYUV64: AVPixelFormat = AV_PIX_FMT_AYUV64BE;
-
-#[cfg(all(feature = "ffmpeg_8_0", target_endian = "little"))]
-pub const AV_PIX_FMT_V30X: AVPixelFormat = AV_PIX_FMT_V30XLE;
-#[cfg(all(feature = "ffmpeg_8_0", target_endian = "big"))]
-pub const AV_PIX_FMT_V30X: AVPixelFormat = AV_PIX_FMT_V30XBE;
+pub const AV_PIX_FMT_AYUV64: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_AYUV64BE;
 
 #[cfg(all(feature = "ffmpeg_8_0", target_endian = "little"))]
-pub const AV_PIX_FMT_RGBF16: AVPixelFormat = AV_PIX_FMT_RGBF16LE;
+pub const AV_PIX_FMT_V30X: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_V30XLE;
 #[cfg(all(feature = "ffmpeg_8_0", target_endian = "big"))]
-pub const AV_PIX_FMT_RGBF16: AVPixelFormat = AV_PIX_FMT_RGBF16BE;
+pub const AV_PIX_FMT_V30X: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_V30XBE;
 
 #[cfg(all(feature = "ffmpeg_8_0", target_endian = "little"))]
-pub const AV_PIX_FMT_RGB96: AVPixelFormat = AV_PIX_FMT_RGB96LE;
+pub const AV_PIX_FMT_RGBF16: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_RGBF16LE;
 #[cfg(all(feature = "ffmpeg_8_0", target_endian = "big"))]
-pub const AV_PIX_FMT_RGB96: AVPixelFormat = AV_PIX_FMT_RGB96BE;
+pub const AV_PIX_FMT_RGBF16: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_RGBF16BE;
 
 #[cfg(all(feature = "ffmpeg_8_0", target_endian = "little"))]
-pub const AV_PIX_FMT_RGBA128: AVPixelFormat = AV_PIX_FMT_RGBA128LE;
+pub const AV_PIX_FMT_RGB96: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_RGB96LE;
 #[cfg(all(feature = "ffmpeg_8_0", target_endian = "big"))]
-pub const AV_PIX_FMT_RGBA128: AVPixelFormat = AV_PIX_FMT_RGBA128BE;
+pub const AV_PIX_FMT_RGB96: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_RGB96BE;
 
 #[cfg(all(feature = "ffmpeg_8_0", target_endian = "little"))]
-pub const AV_PIX_FMT_Y216: AVPixelFormat = AV_PIX_FMT_Y216LE;
+pub const AV_PIX_FMT_RGBA128: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_RGBA128LE;
 #[cfg(all(feature = "ffmpeg_8_0", target_endian = "big"))]
-pub const AV_PIX_FMT_Y216: AVPixelFormat = AV_PIX_FMT_Y216BE;
+pub const AV_PIX_FMT_RGBA128: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_RGBA128BE;
 
 #[cfg(all(feature = "ffmpeg_8_0", target_endian = "little"))]
-pub const AV_PIX_FMT_XV48: AVPixelFormat = AV_PIX_FMT_XV48LE;
+pub const AV_PIX_FMT_Y216: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_Y216LE;
 #[cfg(all(feature = "ffmpeg_8_0", target_endian = "big"))]
-pub const AV_PIX_FMT_XV48: AVPixelFormat = AV_PIX_FMT_XV48BE;
+pub const AV_PIX_FMT_Y216: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_Y216BE;
 
 #[cfg(all(feature = "ffmpeg_8_0", target_endian = "little"))]
-pub const AV_PIX_FMT_YUV444P10MSB: AVPixelFormat = AV_PIX_FMT_YUV444P10MSBLE;
+pub const AV_PIX_FMT_XV48: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_XV48LE;
 #[cfg(all(feature = "ffmpeg_8_0", target_endian = "big"))]
-pub const AV_PIX_FMT_YUV444P10MSB: AVPixelFormat = AV_PIX_FMT_YUV444P10MSBBE;
+pub const AV_PIX_FMT_XV48: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_XV48BE;
 
 #[cfg(all(feature = "ffmpeg_8_0", target_endian = "little"))]
-pub const AV_PIX_FMT_YUV444P12MSB: AVPixelFormat = AV_PIX_FMT_YUV444P12MSBLE;
+pub const AV_PIX_FMT_YUV444P10MSB: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_YUV444P10MSBLE;
 #[cfg(all(feature = "ffmpeg_8_0", target_endian = "big"))]
-pub const AV_PIX_FMT_YUV444P12MSB: AVPixelFormat = AV_PIX_FMT_YUV444P12MSBBE;
+pub const AV_PIX_FMT_YUV444P10MSB: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_YUV444P10MSBBE;
 
 #[cfg(all(feature = "ffmpeg_8_0", target_endian = "little"))]
-pub const AV_PIX_FMT_GBRP10MSB: AVPixelFormat = AV_PIX_FMT_GBRP10MSBLE;
+pub const AV_PIX_FMT_YUV444P12MSB: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_YUV444P12MSBLE;
 #[cfg(all(feature = "ffmpeg_8_0", target_endian = "big"))]
-pub const AV_PIX_FMT_GBRP10MSB: AVPixelFormat = AV_PIX_FMT_GBRP10MSBBE;
+pub const AV_PIX_FMT_YUV444P12MSB: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_YUV444P12MSBBE;
 
 #[cfg(all(feature = "ffmpeg_8_0", target_endian = "little"))]
-pub const AV_PIX_FMT_GBRP12MSB: AVPixelFormat = AV_PIX_FMT_GBRP12MSBLE;
+pub const AV_PIX_FMT_GBRP10MSB: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_GBRP10MSBLE;
 #[cfg(all(feature = "ffmpeg_8_0", target_endian = "big"))]
-pub const AV_PIX_FMT_GBRP12MSB: AVPixelFormat = AV_PIX_FMT_GBRP12MSBBE;
+pub const AV_PIX_FMT_GBRP10MSB: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_GBRP10MSBBE;
+
+#[cfg(all(feature = "ffmpeg_8_0", target_endian = "little"))]
+pub const AV_PIX_FMT_GBRP12MSB: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_GBRP12MSBLE;
+#[cfg(all(feature = "ffmpeg_8_0", target_endian = "big"))]
+pub const AV_PIX_FMT_GBRP12MSB: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_GBRP12MSBBE;
 
 #[cfg(all(feature = "ffmpeg_9_1", target_endian = "little"))]
-pub const AV_PIX_FMT_XYZP12: AVPixelFormat = AV_PIX_FMT_XYZP12LE;
+pub const AV_PIX_FMT_XYZP12: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_XYZP12LE;
 #[cfg(all(feature = "ffmpeg_9_1", target_endian = "big"))]
-pub const AV_PIX_FMT_XYZP12: AVPixelFormat = AV_PIX_FMT_XYZP12BE;
+pub const AV_PIX_FMT_XYZP12: AVPixelFormat = AVPixelFormat::AV_PIX_FMT_XYZP12BE;
