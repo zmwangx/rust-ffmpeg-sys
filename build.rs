@@ -1767,7 +1767,7 @@ fn main() {
         // constants.
         .newtype_enum(r"(AV|Sw)\w*[a-z]\w*")
         // Those that are flags can be put together with `|`. bindgen asks this pattern first.
-        .bitfield_enum(r"(AV|Sw)\w*(Flags?|Props)|SwsBackend|AVRounding")
+        .bitfield_enum(r"(AV|Sw)\w*(Flags?|Props)|SwsBackend|AVRounding|AVOptionType")
         .prepend_enum_name(false)
         .wrap_unsafe_ops(true)
         .derive_eq(true)

@@ -46,6 +46,17 @@ fn flags_are_printed_one_by_one() {
     );
 }
 
+/// An option's type is a number, and its flag for a list of them goes with each.
+#[cfg(feature = "ffmpeg_7_0")]
+#[test]
+fn a_list_option_prints_the_type_of_its_values() {
+    use AVOptionType as T;
+    assert_eq!(
+        format!("{:?}", T::AV_OPT_TYPE_INT64 | T::AV_OPT_TYPE_FLAG_ARRAY),
+        "AV_OPT_TYPE_INT64|AV_OPT_TYPE_FLAG_ARRAY"
+    );
+}
+
 #[test]
 fn a_struct_prints_the_names_that_it_holds() {
     let descriptor: AVCodecDescriptor = unsafe { std::mem::zeroed() };
