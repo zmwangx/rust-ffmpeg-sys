@@ -3,17 +3,22 @@ extern crate cc;
 extern crate num_cpus;
 extern crate pkg_config;
 
+mod enum_names;
+
+use std::cell::RefCell;
 use std::env;
 use std::fmt::Write as FmtWrite;
 use std::fs::{self, File};
 use std::io::{self, BufRead, BufReader, Write};
 use std::path::{Path, PathBuf};
 use std::process::Command;
+use std::rc::Rc;
 use std::str;
 
 use bindgen::callbacks::{
     EnumVariantCustomBehavior, EnumVariantValue, IntKind, MacroParsingBehavior, ParseCallbacks,
 };
+use enum_names::{EnumNames, name_enum_values};
 
 #[derive(Debug)]
 struct Library {
@@ -71,7 +76,9 @@ static LIBRARIES: &[Library] = &[
 ];
 
 #[derive(Debug)]
-struct Callbacks;
+struct Callbacks {
+    enums: Rc<RefCell<Vec<EnumNames>>>,
+}
 
 impl ParseCallbacks for Callbacks {
     fn int_macro(&self, _name: &str, value: i64) -> Option<IntKind> {
@@ -101,14 +108,31 @@ impl ParseCallbacks for Callbacks {
 
     fn enum_variant_behavior(
         &self,
-        _enum_name: Option<&str>,
+        enum_name: Option<&str>,
         original_variant_name: &str,
-        _variant_value: EnumVariantValue,
+        variant_value: EnumVariantValue,
     ) -> Option<EnumVariantCustomBehavior> {
         let dummy_codec_id_prefix = "AV_CODEC_ID_FIRST_";
         if original_variant_name.starts_with(dummy_codec_id_prefix) {
             Some(EnumVariantCustomBehavior::Constify)
         } else {
+            if let Some(name) = enum_name {
+                let name = name.trim_start_matches("enum ");
+                let value = match variant_value {
+                    EnumVariantValue::Boolean(value) => value.into(),
+                    EnumVariantValue::Signed(value) => value.into(),
+                    EnumVariantValue::Unsigned(value) => value.into(),
+                };
+                let mut enums = self.enums.borrow_mut();
+                let index = enums.iter().position(|(known, _)| known == name);
+                let index = index.unwrap_or_else(|| {
+                    enums.push((name.to_string(), Vec::new()));
+                    enums.len() - 1
+                });
+                enums[index]
+                    .1
+                    .push((original_variant_name.to_string(), value));
+            }
             None
         }
     }
@@ -1638,6 +1662,7 @@ fn main() {
     // The bindgen::Builder is the main entry point
     // to bindgen, and lets you build up options for
     // the resulting bindings.
+    let enums = Rc::<RefCell<Vec<EnumNames>>>::default();
     let mut builder = bindgen::Builder::default()
         // Shim dir first, so our stubs win over the real SDK headers on the path (by design, to avoid generating bindings for full SDKs).
         .clang_arg(&hwcontext_stub_dir)
@@ -1747,7 +1772,9 @@ fn main() {
         .wrap_unsafe_ops(true)
         .derive_eq(true)
         .size_t_is_usize(true)
-        .parse_callbacks(Box::new(Callbacks));
+        .parse_callbacks(Box::new(Callbacks {
+            enums: Rc::clone(&enums),
+        }));
 
     if let Some(sysroot) = sysroot.as_deref() {
         builder = builder.clang_arg(format!("--sysroot={sysroot}"));
@@ -1886,13 +1913,15 @@ fn main() {
     builder = builder.header("hwcontext_wrapper.h");
 
     // Finish the builder and generate the bindings.
-    let bindings = builder
+    let mut bindings = builder
         .generate()
         // Unwrap the Result and panic on failure.
-        .expect("Unable to generate bindings");
+        .expect("Unable to generate bindings")
+        .to_string();
+    let debug_impls = name_enum_values(&mut bindings, &enums.take());
 
     // Write the bindings to the $OUT_DIR/bindings.rs file.
-    bindings
-        .write_to_file(output().join("bindings.rs"))
-        .expect("Couldn't write bindings!");
+    fs::write(output().join("bindings.rs"), bindings).expect("Couldn't write bindings!");
+    fs::write(output().join("enum_debug.rs"), debug_impls)
+        .expect("Couldn't write the enums' Debug!");
 }

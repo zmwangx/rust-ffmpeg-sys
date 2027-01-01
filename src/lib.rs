@@ -15,6 +15,9 @@
 extern crate libc;
 
 include!(concat!(env!("OUT_DIR"), "/bindings.rs"));
+include!(concat!(env!("OUT_DIR"), "/enum_debug.rs"));
+
+mod enum_debug;
 
 #[macro_use]
 mod avutil;
